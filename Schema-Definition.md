@@ -1,0 +1,26 @@
+The following is a sample table, with bare minimum requirement for schema JSON file.
+
+```json
+{
+    "schema_name": "SCHEMA_NAME",
+    "tables": {
+         "TABLE_NAME": {
+             "kind": "table",
+             "table_name": "TABLE_NAME",
+             "schema_name": "SCHEMA_NAME",
+             "keys": [
+                 {"unique_columns": ["ID_COLUMN"]}
+             ],
+             "foreign_keys": [],
+             "column_definitions": [
+                 {
+                     "name": "ID_COLUMN",
+                     "type": {
+                         "typename": "TYPE"
+                    }
+                 }
+             ]
+         }      
+    }
+}
+```
