@@ -24,6 +24,6 @@ The following is a sample table, with bare minimum requirement for schema JSON f
     }
 }
 ```
-> `table_name` is the only extra required property. All the other properties are exactly the same as what ERMrest expects/requires. 
+> `table_name` is the only extra required property for creating schemas using this tool. All the other properties are exactly the same as what ERMrest expects/requires. 
 
 For more information about what these properties mean, please refer to [this document](https://github.com/informatics-isi-edu/ermrestjs/wiki/ERMrest-101).
