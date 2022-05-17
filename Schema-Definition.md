@@ -24,3 +24,5 @@ The following is a sample table, with bare minimum requirement for schema JSON f
     }
 }
 ```
+
+For more information about what these properties mean, please refer to [this document](https://github.com/informatics-isi-edu/ermrestjs/wiki/ERMrest-101)
